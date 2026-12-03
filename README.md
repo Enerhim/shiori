@@ -1,5 +1,7 @@
 # Shiori
 
+![Shiori](docs/banner.png)
+
 terminal gf to make the hole in your heart even bigger
 
 - Long-term memory with local embeddings, rolling summaries of long chats, and promise tracking
