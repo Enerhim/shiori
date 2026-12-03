@@ -1,0 +1,9 @@
+# Copy to ~/.config/shiori/discord.toml, then chmod 600 that file.
+# SHIORI_DISCORD_TOKEN overrides token (the config file is still required).
+token = "REPLACE_WITH_BOT_TOKEN"
+user_id = 123
+# Optional: omit both to use only DMs.
+guild_id = 456
+channel_id = 789
+# Higher-spice photos go to the channel only with this flag AND an age-restricted channel.
+private_photos_in_channel = false

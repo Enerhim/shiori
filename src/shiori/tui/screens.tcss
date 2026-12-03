@@ -1,0 +1,100 @@
+/* Utility screens share a two-cell gutter and one-row rhythm. */
+BaseScreen { padding: 1 2; }
+.screen-header { height: 1; margin-bottom: 1; }
+.screen-title { width: auto; height: 1; color: $shiori-accent; text-style: bold; }
+.screen-hint { width: 1fr; height: 1; margin-left: 2; color: $shiori-faint; text-align: right; text-overflow: ellipsis; text-wrap: nowrap; }
+.section-title { height: 1; margin-top: 1; color: $shiori-accent; text-style: bold; }
+.first-section, .day-heading:first-child { margin-top: 0; }
+.empty-state { height: 1; color: $shiori-muted; }
+#gallery-grid { height: 1fr; }
+.gallery-day { grid-size: 3; grid-columns: 1fr; grid-rows: 18; height: auto; grid-gutter: 1 2; }
+.gallery-day Photo { width: 100%; height: 18; padding: 0; border: thick transparent; background: $shiori-surface; }
+.gallery-day Photo:focus { border: thick $shiori-accent; background: $shiori-raised; }
+#full-photo { width: 100%; height: 1fr; }
+ListView { background: $shiori-bg; background-tint: transparent; }
+ListView:focus { background-tint: transparent; }
+ListItem { height: auto; min-height: 1; padding: 0 1; background: $shiori-bg; }
+ListItem Label { width: 100%; height: auto; }
+ListView:focus > ListItem.-highlight { text-style: none; background: $shiori-raised; color: $shiori-accent; }
+ListItem.-highlight { background: $shiori-raised; }
+Markdown { padding: 0; background: $shiori-bg; color: $shiori-text; }
+MarkdownH3 { margin: 1 0 0 0; color: $shiori-accent; }
+MarkdownH3:first-child { margin-top: 0; }
+MarkdownParagraph { margin: 0 0 1 0; }
+.setting, .look-setting { height: auto; min-height: 1; border-left: blank transparent; }
+.setting:focus-within, .look-setting:focus-within { background: $shiori-raised; border-left: wide $shiori-accent; }
+.setting > Label, .look-setting > Label { width: 26; height: 1; color: $shiori-muted; padding-left: 1; }
+.setting Input { width: 1fr; height: 1; min-height: 1; border: none; padding: 0 1; background: transparent; }
+.setting Input:focus { border: none; background: transparent; }
+.setting Switch { width: 1fr; height: 1; border: none; padding: 0 1; background: transparent; }
+.setting Switch:focus { border: none; }
+.setting Switch.-on .switch--slider { color: $shiori-accent; }
+.setting Button, .look-setting Button { height: 1; min-width: 1; border: none; padding: 0 1; content-align: left middle; text-align: left; background: transparent; text-style: none; color: $shiori-text; text-overflow: ellipsis; }
+.setting > Button { width: 1fr; }
+.setting Button:focus, .look-setting Button:focus { text-style: bold; color: $shiori-accent; }
+.setting Button:hover, .look-setting Button:hover, .look-setting .colour-chip.chosen { background: $shiori-raised; }
+.chip-grid { padding-left: 1; width: 1fr; height: auto; grid-size: 4; grid-columns: 1fr; grid-rows: 1; grid-gutter: 0 1; }
+.colour-chip { width: 100%; line-pad: 1; }
+.setting .hex-input { width: 14; }
+.hex-swatch { width: 7; height: 1; padding: 0 1; }
+.hex-error { width: 1fr; height: 1; color: $shiori-accent; }
+.invalid-colour { color: $shiori-accent; }
+#settings-content, #preference-items, #memories, #world-content { height: 1fr; }
+#preference-state { height: 1; margin-top: 1; color: $shiori-faint; }
+.list-actions { height: 1; margin-top: 1; align-horizontal: right; }
+.list-actions Button { height: 1; min-width: 10; width: auto; margin-left: 2; padding: 0 1; }
+.activity-row { height: 1; }
+.activity-time { width: 12; height: 1; color: $shiori-faint; }
+.activity-phrase { width: 1fr; height: 1; }
+EditModal, WipeChatModal { align: center middle; padding: 1 2; background: $shiori-bg 85%; }
+#modal-box { width: 70; max-width: 100%; height: auto; padding: 1 2; background: $shiori-surface; border: round $shiori-border; }
+#modal-box .modal-title { height: auto; color: $shiori-accent; text-style: bold; margin-bottom: 1; }
+.modal-body { height: auto; margin-bottom: 1; }
+#modal-box Input { height: 3; background: $shiori-raised; color: $shiori-text; border: round $shiori-border; }
+#modal-box Input:focus { border: round $shiori-accent; }
+#modal-box Checkbox { height: 1; border: none; padding: 0; background: transparent; }
+.modal-actions { height: 1; margin-top: 1; align-horizontal: right; }
+.modal-actions Button { width: auto; min-width: 10; height: 1; margin-left: 2; padding: 0 1; }
+
+.memory-line { height: auto; min-height: 1; }
+.memory-text { width: 1fr; height: auto; margin-right: 2; }
+.memory-category { width: 14; height: 1; color: $shiori-muted; }
+.memory-importance { width: 6; height: 1; color: $shiori-accent; }
+.memory-pin { width: 4; height: 1; color: $shiori-muted; }
+.gallery-day .photo-frame { height: 1fr; align: center middle; }
+.gallery-day .photo-image { height: 100%; }
+.photo-footer { height: 1; width: 100%; color: $shiori-muted; text-align: center; }
+Photo:focus .photo-footer { color: $shiori-accent; text-style: bold; }
+Photo.deleted, .gallery-day Photo.deleted { height: 1; border: none; padding: 0; background: transparent; }
+Photo.deleted .photo-frame { height: 1; background: transparent; align: left top; }
+Photo.deleted .photo-label { height: 1; width: auto; padding: 0; }
+Photo.deleted .photo-footer { display: none; }
+
+#photo-info { height: auto; max-height: 40%; color: $shiori-muted; background: $shiori-surface; padding: 1; }
+#photo-details { height: auto; color: $shiori-muted; }
+#search-results { height: 1fr; }
+#search-results ListItem { padding: 1; }
+
+/* Model picker */
+#models-content { height: 1fr; }
+#models-hardware { height: auto; color: $shiori-muted; }
+#models-warning { height: auto; margin-top: 1; color: $shiori-accent; }
+#models-presets { height: auto; }
+.preset-card { height: auto; margin-top: 1; padding: 0 1; border-left: wide $shiori-border; }
+.preset-card:focus-within { border-left: wide $shiori-accent; background: $shiori-raised; }
+.preset-title { height: 1; }
+.preset-summary { height: auto; color: $shiori-muted; }
+.preset-actions { height: 1; margin-top: 1; }
+.preset-actions Button { width: auto; min-width: 18; height: 1; margin-right: 2; padding: 0 1; border: none; }
+.preset-actions Button:focus { color: $shiori-accent; text-style: bold; }
+#models-download { height: 1; margin-top: 1; }
+#models-download-label { width: 1fr; height: 1; color: $shiori-muted; text-overflow: ellipsis; text-wrap: nowrap; }
+#models-progress { width: 30; height: 1; }
+#models-progress Bar > .bar--bar, #models-progress Bar > .bar--complete { color: $shiori-accent; background: $shiori-border; }
+#models-cancel { width: auto; min-width: 8; height: 1; margin-left: 2; padding: 0 1; border: none; }
+.models-help { height: auto; margin-top: 1; color: $shiori-faint; }
+PickerModal { align: center middle; padding: 1 2; background: $shiori-bg 85%; }
+.picker-box { width: 90; max-width: 100%; }
+#picker-options { height: auto; max-height: 24; background: $shiori-surface; border: none; }
+#picker-options > .option-list--option-highlighted { background: $shiori-raised; color: $shiori-accent; }
+.picker-hint { height: 1; margin-top: 1; color: $shiori-faint; }

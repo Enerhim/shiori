@@ -1,0 +1,173 @@
+{
+  "ev": "welcome",
+  "name": "Shiori",
+  "user": "Test User",
+  "state": {
+    "status": "online",
+    "mood": {
+      "label": "warm",
+      "emotions": {},
+      "needs": {}
+    },
+    "world": {
+      "activity": "reading",
+      "detail": "a story",
+      "since": 1804939200
+    },
+    "system": {},
+    "user_activity": {
+      "summary": "idle"
+    },
+    "crisis": false
+  },
+  "history": [
+    {
+      "id": 1,
+      "ts": 1804939201,
+      "role": "her",
+      "text": "The rain sounds nice.",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 2,
+      "ts": 1804939202,
+      "role": "her",
+      "text": "I have some tea.",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 3,
+      "ts": 1804939203,
+      "role": "user",
+      "text": "What are you reading?",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 4,
+      "ts": 1804939204,
+      "role": "her",
+      "text": "A story about a lighthouse.",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 5,
+      "ts": 1804939205,
+      "role": "her",
+      "text": "That sounds interesting.",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 6,
+      "ts": 1804939206,
+      "role": "user",
+      "text": "The keeper found a map.",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 7,
+      "ts": 1804939207,
+      "role": "her",
+      "text": "Where did it lead?",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 8,
+      "ts": 1804939208,
+      "role": "her",
+      "text": "To a small island.",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 9,
+      "ts": 1804939209,
+      "role": "user",
+      "text": "Was there a boat?",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 10,
+      "ts": 1804939210,
+      "role": "her",
+      "text": "A bright yellow one.",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 11,
+      "ts": 1804939211,
+      "role": "her",
+      "text": "Any pictures?",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 12,
+      "ts": 1804939212,
+      "role": "user",
+      "text": "Here is a sample photo.",
+      "kind": "chat",
+      "seen": true,
+      "image": {
+        "id": 1,
+        "path": "synthetic-missing-photo.png",
+        "spice": 0
+      }
+    },
+    {
+      "id": 13,
+      "ts": 1804939213,
+      "role": "her",
+      "text": "Nice colors.",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 14,
+      "ts": 1804939214,
+      "role": "her",
+      "text": "The sky is clearing.",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 15,
+      "ts": 1804939215,
+      "role": "user",
+      "text": "Time for a walk?",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    },
+    {
+      "id": 16,
+      "ts": 1804939216,
+      "role": "her",
+      "text": "Let us take the scenic route.",
+      "kind": "chat",
+      "seen": true,
+      "image": null
+    }
+  ]
+}

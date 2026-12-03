@@ -1,0 +1,30 @@
+/* Profile sidebar. Owner: sidebar worker. */
+#sidebar {
+    width: 36;
+    display: none;
+    padding: 0 2;
+    border-left: solid $shiori-border;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+    scrollbar-size: 1 1;
+    color: $shiori-text;
+}
+#avatar { height: 14; align: center middle; margin-bottom: 1; }
+#avatar .portrait-image { width: auto; height: 14; max-width: 100%; }
+/* Discord-style custom status: a filled bubble under her name. */
+#profile-activity {
+    height: auto;
+    background: $shiori-surface;
+    padding: 0 1;
+    margin-top: 1;
+}
+#profile-identity { height: auto; }
+#profile-name, #profile-status { height: 1; }
+#sidebar .profile-panel {
+    height: auto;
+    padding: 0 1;
+    margin-top: 1;
+    background: $shiori-surface;
+}
+#profile-chips { height: auto; margin-top: 1; }

@@ -1,0 +1,53 @@
+/* The editor scrolls independently; primary actions and progress stay in view. */
+#rp-panes { height: 1fr; }
+#rp-library { width: 28%; min-width: 23; max-width: 48; margin-right: 2; border-right: solid $shiori-border; padding-right: 1; }
+#rp-list { height: 1fr; }
+#rp-list ListItem { padding: 1 1; }
+#rp-empty { height: auto; color: $shiori-muted; }
+.rp-library-actions { height: auto; }
+.rp-library-actions Button { width: 100%; height: 1; margin-top: 1; }
+#rp-detail { width: 1fr; }
+#rp-selection { height: 1; color: $shiori-accent; text-style: bold; text-wrap: nowrap; text-overflow: ellipsis; }
+#rp-editor { height: 1fr; padding-right: 1; }
+.field-label { height: 1; margin-top: 1; color: $shiori-muted; }
+#rp-editor Input { height: 3; border: round $shiori-border; background: $shiori-surface; }
+#rp-editor Input:focus { border: round $shiori-accent; }
+#rp-editor TextArea { height: 6; min-height: 4; border: round $shiori-border; background: $shiori-surface; }
+#rp-editor TextArea:focus { border: round $shiori-accent; }
+.rp-face-note { height: auto; margin-top: 1; color: $shiori-muted; }
+.rp-actions { grid-size: 2; grid-columns: 1fr; grid-rows: 1; grid-gutter: 1; height: auto; margin: 1 0; }
+.rp-actions Button { width: 100%; min-width: 1; height: 1; padding: 0 1; }
+#rp-save-actions { grid-size: 4; margin-bottom: 0; }
+.job-progress { height: 1; margin-top: 1; }
+.job-progress Static { height: 1; width: 24; color: $shiori-muted; text-wrap: nowrap; text-overflow: ellipsis; }
+.job-progress ProgressBar { width: 1fr; height: 1; }
+.job-progress Bar { width: 1fr; }
+.job-progress .bar--bar { color: $shiori-accent; background: $shiori-border; }
+.job-progress .bar--complete, .job-progress .bar--indeterminate { color: $shiori-accent; }
+.job-error { height: auto; max-height: 3; color: $shiori-accent; }
+#rp-portraits { grid-size: 4; grid-columns: 1fr; grid-rows: 9; grid-gutter: 1; height: auto; margin-top: 1; }
+.portrait-tile { height: 9; border: solid $shiori-border; background: $shiori-surface; }
+.portrait-tile:focus { border: solid $shiori-accent; }
+.portrait-empty { height: 1fr; content-align: center middle; color: $shiori-faint; }
+.portrait-caption { height: 1; text-align: center; color: $shiori-muted; text-wrap: nowrap; text-overflow: ellipsis; }
+.portrait-photo { height: 1fr; width: 100%; max-width: 100%; }
+.portrait-photo .photo-frame { height: 1fr; }
+.portrait-photo .photo-image { height: 100%; }
+#studio-prompt { height: 5; border: round $shiori-border; background: $shiori-surface; }
+#studio-prompt:focus { border: round $shiori-accent; }
+#studio-controls { grid-size: 3; grid-columns: 1fr; grid-rows: 3; grid-gutter: 0 1; height: 6; }
+.studio-control { height: 3; align-vertical: middle; }
+.studio-control Label { width: 8; height: 1; margin-top: 1; color: $shiori-muted; }
+.studio-control Input, .studio-control Select { width: 1fr; height: 3; border: round $shiori-border; background: $shiori-surface; padding: 0 1; }
+.studio-control Input:focus { border: round $shiori-accent; }
+.studio-control Select { border: none; padding: 0; }
+.studio-control SelectCurrent { border: round $shiori-border; background: $shiori-surface; padding: 0 1; }
+.studio-control Select:focus SelectCurrent { border: round $shiori-accent; }
+#studio-actions { height: 3; align: right middle; }
+#studio-actions Button { height: 1; width: 1fr; min-width: 1; margin-left: 1; padding: 0 1; }
+.studio-job { height: auto; }
+.studio-job-prompt { height: auto; max-height: 3; }
+.studio-placeholder { height: 18; width: 100%; border: thick $shiori-border; background: $shiori-surface; color: $shiori-faint; content-align: center middle; }
+
+#rp-sessions { height: 5; max-height: 20%; }
+#rp-continue { height: 1; min-height: 1; width: auto; padding: 0 1; margin-bottom: 1; }

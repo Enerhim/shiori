@@ -1,0 +1,38 @@
+/* Shared palette, controls and terminal backgrounds. */
+Screen { background: $shiori-bg; color: $shiori-text; layers: wallpaper content; }
+Button { background: $shiori-raised; color: $shiori-text; border: none; }
+Button:focus { background: $shiori-raised; color: $shiori-accent; text-style: bold; }
+Button:hover { background: $shiori-surface; }
+Widget {
+    scrollbar-color: $shiori-border;
+    scrollbar-color-hover: $shiori-faint;
+    scrollbar-color-active: $shiori-accent;
+    scrollbar-background: $shiori-surface;
+    scrollbar-size: 1 1;
+}
+/* Inputs scroll sideways by themselves; a scrollbar would cover their only text row. (Must come after the Widget rule.) */
+Input { color: $shiori-text; scrollbar-size-horizontal: 0; }
+#wallpaper { layer: wallpaper; position: absolute; width: 100%; height: 100%; display: none; }
+#body { layer: content; }
+.terminal-transparent { background: ansi_default; }
+.terminal-transparent Screen, .terminal-transparent Widget, .terminal-transparent #composer,
+.terminal-transparent ListItem.-highlight, .terminal-transparent ListView:focus > ListItem.-highlight,
+.terminal-transparent Button:focus, .terminal-transparent Button:hover,
+.terminal-transparent .setting:focus-within, .terminal-transparent .look-setting:focus-within,
+.terminal-transparent .look-setting .colour-chip.chosen, .terminal-transparent #modal-box,
+.terminal-transparent #modal-box Input,
+.terminal-transparent #composer .text-area--cursor {
+    background: transparent; background-tint: transparent;
+    scrollbar-background: transparent;
+    scrollbar-background-hover: transparent;
+    scrollbar-background-active: transparent;
+    scrollbar-corner-color: transparent;
+}
+.terminal-transparent #composer .text-area--cursor { color: $shiori-accent; text-style: reverse; }
+
+VerticalScroll, ListView, ChatLog { scrollbar-gutter: stable; }
+
+.terminal-transparent Input > .input--selection,
+.terminal-transparent Input > .input--cursor {
+    background: transparent; color: $shiori-accent; text-style: reverse;
+}
